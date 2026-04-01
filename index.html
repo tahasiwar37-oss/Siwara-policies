@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siwara - السياسات والشروط</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        nav {
+            background: #f8f9fa;
+            padding: 20px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        nav a {
+            display: inline-block;
+            padding: 12px 25px;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 8px;
+            border: 2px solid #667eea;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+        
+        nav a:hover {
+            background: #667eea;
+            color: white;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+            display: none;
+        }
+        
+        .section.active {
+            display: block;
+        }
+        
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .section h3 {
+            color: #764ba2;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+        
+        .section p {
+            margin-bottom: 15px;
+            text-align: justify;
+            line-height: 1.8;
+        }
+        
+        .section ul {
+            margin-right: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .section li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        
+        .welcome {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .welcome h2 {
+            color: white;
+            border-bottom-color: white;
+        }
+        
+        footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            border-top: 1px solid #e0e0e0;
+            color: #666;
+        }
+        
+        .language-toggle {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            
+            nav {
+                flex-direction: column;
+            }
+            
+            nav a {
+                width: 100%;
+                text-align: center;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎨 Siwara</h1>
+        <p>مساعدك الذكي لتنسيق الملابس | Your Smart Fashion Coordinator</p>
+    </header>
+    
+    <nav>
+        <a href="#" onclick="showSection('home')">الرئيسية | Home</a>
+        <a href="#" onclick="showSection('privacy')">سياسة الخصوصية | Privacy</a>
+        <a href="#" onclick="showSection('terms')">شروط الاستخدام | Terms</a>
+    </nav>
+    
+    <div class="container">
+        <div class="content">
+            <!-- Home Section -->
+            <div id="home" class="section active">
+                <div class="welcome">
+                    <h2>مرحباً بك في Siwara 👋</h2>
+                    <p>تطبيق ذكي لتنسيق الملابس يساعدك على اختيار الإطلالة المناسبة لكل مناسبة.</p>
+                    <p style="margin-top: 15px;">Welcome to Siwara! A smart app to help you coordinate your outfits for every occasion.</p>
+                </div>
+                
+                <h2>السياسات والشروط | Policies & Terms</h2>
+                <p>يرجى قراءة السياسات والشروط التالية قبل استخدام التطبيق:</p>
+                
+                <h3>📋 سياسة الخصوصية | Privacy Policy</h3>
+                <p>توضح كيفية جمع واستخدام بيانات المستخدمين. <a href="#" onclick="showSection('privacy')" style="color: #667eea; font-weight: bold;">اقرأ المزيد →</a></p>
+                
+                <h3>⚖️ شروط الاستخدام | Terms of Service</h3>
+                <p>تحتوي على الشروط والأحكام الخاصة باستخدام التطبيق. <a href="#" onclick="showSection('terms')" style="color: #667eea; font-weight: bold;">اقرأ المزيد →</a></p>
+            </div>
+            
+            <!-- Privacy Section -->
+            <div id="privacy" class="section">
+                <h2>سياسة الخصوصية | Privacy Policy</h2>
+                <p><strong>آخر تحديث: 31 مارس 2026</strong></p>
+                
+                <h3>1. مقدمة | Introduction</h3>
+                <p>نحن في تطبيق Siwara نقدر خصوصيتك ونلتزم بحماية بيانات المستخدمين.</p>
+                
+                <h3>2. البيانات التي نجمعها | Data We Collect</h3>
+                <ul>
+                    <li><strong>الألوان المفضلة:</strong> الألوان التي تضيفها إلى خزانتك</li>
+                    <li><strong>تفضيلات الإطلالة:</strong> المناسبات، الأنماط، الفصول المختارة</li>
+                    <li><strong>الإطلالات المحفوظة:</strong> الإطلالات التي تحفظها</li>
+                    <li><strong>إعدادات التطبيق:</strong> اللغة، أوقات التنبيهات</li>
+                </ul>
+                
+                <h3>3. كيفية استخدام البيانات | How We Use Your Data</h3>
+                <ul>
+                    <li>تحسين التجربة والتوصيات</li>
+                    <li>توفير الخدمات الأساسية</li>
+                    <li>الأمان والامتثال القانوني</li>
+                </ul>
+                
+                <h3>4. تخزين البيانات | Data Storage</h3>
+                <p>معظم بيانات المستخدم يتم تخزينها محلياً على جهازك. البيانات لا تُرسل إلى خوادمنا إلا عند المشاركة.</p>
+                
+                <h3>5. مشاركة البيانات | Data Sharing</h3>
+                <p><strong>لا نشارك بيانات المستخدم مع أطراف ثالثة:</strong></p>
+                <ul>
+                    <li>لا نبيع بيانات المستخدمين</li>
+                    <li>لا نشارك البيانات مع شركات إعلانات</li>
+                    <li>لا نستخدم البيانات للتسويق الخارجي</li>
+                </ul>
+                
+                <h3>6. أمان البيانات | Data Security</h3>
+                <ul>
+                    <li>التشفير للبيانات المشاركة</li>
+                    <li>استخدام خوادم آمنة معتمدة</li>
+                    <li>وصول مقيد للموظفين المصرح لهم</li>
+                </ul>
+                
+                <h3>7. حقوق المستخدم | User Rights</h3>
+                <ul>
+                    <li>حقك في الوصول إلى بيانات المستخدم</li>
+                    <li>حقك في حذف حسابك وبيانات المستخدم</li>
+                    <li>حقك في تصحيح البيانات</li>
+                    <li>حقك في الاعتراض على معالجة البيانات</li>
+                </ul>
+                
+                <h3>📧 التواصل معنا | Contact Us</h3>
+                <p><strong>البريد الإلكتروني:</strong> support@siwara.app</p>
+                <p><strong>الموقع:</strong> www.siwara.app</p>
+            </div>
+            
+            <!-- Terms Section -->
+            <div id="terms" class="section">
+                <h2>شروط الاستخدام | Terms of Service</h2>
+                <p><strong>آخر تحديث: 31 مارس 2026</strong></p>
+                
+                <h3>1. قبول الشروط | Acceptance of Terms</h3>
+                <p>بتحميل واستخدام تطبيق Siwara، فإنك توافق على جميع الشروط والأحكام الموضحة هنا.</p>
+                
+                <h3>2. استخدام التطبيق | Use of the App</h3>
+                <h4>الاستخدام المسموح | Permitted Use:</h4>
+                <ul>
+                    <li>تنسيق الملابس الشخصية</li>
+                    <li>حفظ الإطلالات المفضلة</li>
+                    <li>مشاركة الإطلالات مع المجتمع</li>
+                    <li>الحصول على التنبيهات اليومية</li>
+                </ul>
+                
+                <h4>الاستخدام غير المسموح | Prohibited Use:</h4>
+                <ul>
+                    <li>نشر محتوى مسيء أو مهين</li>
+                    <li>الانتحال أو سرقة الهوية</li>
+                    <li>الإزعاج أو التحرش بمستخدمين آخرين</li>
+                    <li>نشر محتوى غير قانوني</li>
+                    <li>محاولة اختراق أو تعديل التطبيق</li>
+                </ul>
+                
+                <h3>3. محتوى المستخدم | User Content</h3>
+                <p>أنت تمتلك جميع الإطلالات والأوصاف التي تنشرها. بمشاركة إطلالة، تمنح Siwara الحق في عرضها على منصة المجتمع.</p>
+                
+                <h3>4. مسؤولية المستخدم | User Responsibility</h3>
+                <ul>
+                    <li>أنت مسؤول عن دقة المعلومات التي تدخلها</li>
+                    <li>احم كلمة مرور جهازك</li>
+                    <li>لا تشارك بيانات حساسة</li>
+                </ul>
+                
+                <h3>5. إخلاء المسؤولية | Disclaimer</h3>
+                <p>يتم توفير التطبيق "كما هو" دون أي ضمانات. نحن لا نضمن خلو التطبيق من الأخطاء أو استمرارية الخدمة.</p>
+                
+                <h3>6. عدم المسؤولية | No Liability</h3>
+                <p>نحن لا نتحمل مسؤولية الخسائر المالية أو الأضرار النفسية أو فقدان البيانات الناجمة عن استخدام التطبيق.</p>
+                
+                <h3>7. الملكية الفكرية | Intellectual Property</h3>
+                <p>جميع محتويات التطبيق (التصميم، الكود، الرسومات) مملوكة لـ Siwara. يُحظر نسخ أو توزيع التطبيق.</p>
+                
+                <h3>📧 التواصل معنا | Contact Us</h3>
+                <p><strong>البريد الإلكتروني:</strong> support@siwara.app</p>
+                <p><strong>الموقع:</strong> www.siwara.app</p>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 Siwara. جميع الحقوق محفوظة | All rights reserved.</p>
+        <p>تم إنشاء هذا الموقع بواسطة Manus AI | Created by Manus AI</p>
+    </footer>
+    
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Show selected section
+            const selectedSection = document.getElementById(sectionId);
+            if (selectedSection) {
+                selectedSection.classList.add('active');
+                window.scrollTo(0, 0);
+            }
+        }
+    </script>
+</body>
+</html>
